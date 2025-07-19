@@ -2,7 +2,7 @@ from naoqi import ALProxy
 import time
 import math
 
-nao_ip = "169.254.129.162" 
+nao_ip = "INSTERT NAO IP" 
 port = 9559
 
 class Nao:
