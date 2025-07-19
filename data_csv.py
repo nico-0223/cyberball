@@ -58,7 +58,7 @@ def dict_to_csv(data_dict): # + filename for the loop sequencing in the first fu
 
 
 def main():
-    directory_path = "/Users/nic/Desktop/Cyberball 2/Dati_IC Verga/Raw_PRE/output_AA1011-1-20250120_124132.txt"
+    directory_path = "/Users/nic/Desktop/..."  # must be a txt file in a directory
     cleanedList = clean_list(directory_path)
     dictionary = dict_convert(cleanedList)
     dict_to_csv(dictionary)
