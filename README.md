@@ -143,8 +143,3 @@ python data_csv.py
 The existing repository description identifies this as a Cyberball experiment for the RobotiCSS lab. If you use or extend this repository, cite the repository or associated lab/project materials according to your institution's guidance.
 
 ## To be completed
-
-- Add a formal dependency file, such as `requirements.txt` or `environment.yml`.
-- Document the exact Python version and SDK versions used in the lab setup.
-- Document the physical button wiring for each USB-4750 digital input channel.
-- Replace placeholder paths and robot connection settings with a safer configuration mechanism.
