@@ -1,5 +1,10 @@
 # Cyberball NAO Experiment
 
+https://www.nature.com/articles/s41598-026-44312-y 
+
+<img width="685" height="428" alt="Cyberball_image" src="https://github.com/user-attachments/assets/0b67fd15-90bd-418e-8604-765c65fb1af6" />
+
+
 ## Overview
 
 This repository contains a Python implementation of a Cyberball-style ball-passing experiment developed for use with a SoftBank Robotics NAO robot and Advantech USB-4750 digital input hardware. The main program displays a fullscreen Pygame scene with two human/player positions and one NAO position, reads button presses from the USB-4750 device, moves the virtual ball between players, commands NAO movements, and writes basic experimental output data to text files.
