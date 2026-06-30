@@ -2,9 +2,9 @@
 
 ## Overview
 
-This repository contains a Python implementation of a Cyberball-style ball-passing experiment developed for use with a SoftBank Robotics NAO robot and Advantech USB-4750 digital input hardware. The main program displays a fullscreen Pygame scene with two human/player positions and one NAO position, reads button presses from the USB-4750 device, moves the virtual ball between players, commands NAO arm movements, and writes basic experimental output data to text files.
+This repository contains a Python implementation of a Cyberball-style ball-passing experiment developed for use with a SoftBank Robotics NAO robot and Advantech USB-4750 digital input hardware. The main program displays a fullscreen Pygame scene with two human/player positions and one NAO position, reads button presses from the USB-4750 device, moves the virtual ball between players, commands NAO movements, and writes basic experimental output data to text files.
 
-The code appears to be intended for a laboratory setup rather than as a standalone desktop game. Several hardware-specific dependencies and configuration values must be supplied before the experiment can run.
+The code is intended for a laboratory setup. Several hardware-specific dependencies and configuration values must be supplied before the experiment can run.
 
 ## Main purpose
 
@@ -18,7 +18,7 @@ The main experiment loop is implemented in `cyball_OK.py`. It:
 - Records reaction times for the human participant/player receiving the ball.
 - Saves reaction-time and receive-count data under `output_files/` when the session ends.
 
-A helper script, `data_csv.py`, is included to convert a text output format into a CSV file, but it currently contains a placeholder input path and should be reviewed before use.
+A helper script, `data_csv.py`, is included to convert a text output format into a CSV file.
 
 ## Repository structure
 
@@ -36,24 +36,12 @@ A helper script, `data_csv.py`, is included to convert a text output format into
 
 ## Installation
 
-No package manifest such as `requirements.txt`, `pyproject.toml`, or `environment.yml` is included. Install the dependencies manually in the Python environment used by your lab hardware.
+Python = 2.7
 
-A typical setup is:
-
-```bash
-git clone <repository-url>
-cd cyberball
-python -m venv .venv
-source .venv/bin/activate
-pip install pygame keyboard
-```
-
-The hardware-specific libraries are not available from this repository and may require vendor or robot SDK installation:
 
 - `naoqi` for controlling the NAO robot.
 - `Automation.BDaq` / Advantech DAQNavi Python bindings for USB-4750 input.
 
-Depending on the NAOqi SDK version in use, the required Python version may be constrained by the robot SDK. Verify compatibility with the NAOqi and DAQNavi installations available in your environment.
 
 ## Dependencies and environment setup
 
@@ -144,18 +132,6 @@ python data_csv.py
 
   Replace this with the path to the text file that should be converted.
 
-No environment-variable based configuration was found in the repository.
-
-## Known limitations and assumptions
-
-- The project is hardware-dependent and is unlikely to run without a configured NAO robot and USB-4750 device.
-- The repository does not include a dependency lock file or package manifest.
-- The NAO IP address is a placeholder and must be edited before running the main experiment.
-- The main display uses fullscreen mode and hard-coded dimensions.
-- Output formatting in `files_to_txt.py` is simple text rather than a structured data format.
-- `data_csv.py` uses `eval()` while converting cleaned text to a dictionary; only use it with trusted input files.
-- `data_csv.py` appears to be a utility script requiring manual path edits before use.
-- The code contains comments in both English and Italian.
 
 ## Citation and authorship
 
